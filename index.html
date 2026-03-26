@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food App</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background-color: #f8f8f8;
+}
+header {
+background-color: #ff5722;
+color: white;
+padding: 15px;
+text-align: center;
+font-size: 24px;
+}
+.container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+padding: 20px;
+}
+.card {
+background: white;
+width: 250px;
+margin: 15px;
+border-radius: 10px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+overflow: hidden;
+text-align: center;
+}
+.card img {
+width: 100%;
+height: 160px;
+object-fit: cover;
+}
+.card h3 {
+margin: 10px 0;
+}
+.card p {
+color: gray;
+}
+.card button {
+background: #ff5722;
+color: white;
+border: none;
+padding: 10px;
+margin: 10px;
+border-radius: 5px;
+cursor: pointer;
+}
+.card button:hover {
+background: #e64a19;
+}
+</style>
+</head>
+<body>
+
+<header>🍔 My Food App</header>
+
+<div class="container">
+
+<div class="card">
+<img src="https://source.unsplash.com/250x160/?burger" alt="Burger">
+<h3>Burger</h3>
+<p>Delicious beef burger</p>
+<button onclick="order('Burger')">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x160/?pizza" alt="Pizza">
+<h3>Pizza</h3>
+<p>Cheesy pizza</p>
+<button onclick="order('Pizza')">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x160/?pasta" alt="Pasta">
+<h3>Pasta</h3>
+<p>Italian pasta</p>
+<button onclick="order('Pasta')">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/250x160/?biryani" alt="Biryani">
+<h3>Biryani</h3>
+<p>Spicy chicken biryani</p>
+<button onclick="order('Biryani')">Order Now</button>
+</div>
+
+</div>
+
+<script>
+function order(item) {
+alert("You ordered: " + item);
+}
+</script>
+
+</body>
+</html>
